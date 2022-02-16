@@ -1,5 +1,5 @@
 Welcome to the Giftsy wiki!
 
-#Giftsy Design Documents
+# Giftsy Design Documents
 
-- MVP list
+* MVP list
