@@ -1,5 +1,3 @@
-# MVP List
-
 Giftsy is a clone of Esty - a e-commerce company allowing users to sell or buy handmade gifts, sellers can list their products and buyers can be viewed, liked, and left reviews to the items they purchased.
 
 ## 1.Hosting on Heroku (0.5 days)
