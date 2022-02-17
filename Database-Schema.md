@@ -1,14 +1,10 @@
-\begin{table}[]
-\begin{tabular}{lll}
-\hline
-**column name**                   & **data type** & **details**           \\ \hline
-`id`                              & integer       & not null, primary key \\
-`email`                           & string        &                       \\ \cline{1-1}
-\multicolumn{1}{|l|}{`author_id`} &               &                       \\ \cline{1-1}
-`session_token`                   &               &                       \\
-`name`                            &               &                       \\
-`birthday`                        &               &                       \\
-`created_at`                      &               &                       \\
-`updated_at`                      &               &                       \\ \hline
-\end{tabular}
-\end{table}
+| **column name**   | **data type** | **details**               |
+|-------------------|---------------|---------------------------|
+| `id`              | integer       | not null, primary key     |
+| `email`           | string        | not null, indexed, unique |
+| `session_token`   | string        | not null, indexed, unique |
+| `name`            | string        | not null, indexed         |
+| `birthday`        | date          | not null                  |
+| `password_digest` | string        | not null                  |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
