@@ -11,3 +11,19 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
+* index on email, unique: true
+* index on name
+* index on session_token, unique: true
+
+//index on foreign keys and columns that you will frequently search by
+
+## `listing`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | string    | not null, primary key |
+| `title`       | string    | not null              |
+| `description` | string    | not null              |
+| `created_at`  | integer   | not null              |
+| `updated_at`  | integer   | not null              |
+
