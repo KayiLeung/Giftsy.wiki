@@ -17,13 +17,35 @@
 
 //index on foreign keys and columns that you will frequently search by
 
-## `listing`
+## `products`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | string    | not null, primary key |
 | `title`       | string    | not null              |
 | `description` | string    | not null              |
+| `price`       | integer   | not null              |
 | `created_at`  | integer   | not null              |
 | `updated_at`  | integer   | not null              |
+
+* index on title
+
+## `shopping_cart`
+
+| column        | date type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `products_id` | integer   | not null, indexed, foreign key |
+| `buyer_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | integer   | not null                       |
+| `updated_at`  | integer   | not null                       |
+
+## `categories`
+
+| column       | date type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `categories` | string    | not null, indexed, foreign key |
+| `created_at` | integer   | not null                       |
+| `updated_at` | integer   | not null                       |
 
