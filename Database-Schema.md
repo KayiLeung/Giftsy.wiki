@@ -11,24 +11,27 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-* index on email, unique: true
-* index on name
-* index on session_token, unique: true
+* index on `email`, unique: true
+* index on `name`
+* index on `session_token`, unique: true
 
-//index on foreign keys and columns that you will frequently search by
 
 ## `products`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | string    | not null, primary key |
-| `title`       | string    | not null              |
-| `description` | string    | not null              |
-| `price`       | integer   | not null              |
-| `created_at`  | integer   | not null              |
-| `updated_at`  | integer   | not null              |
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | string    | not null, primary key.         |
+| `title`         | string    | not null                       |
+| `description`   | string    | not null                       |
+| `catergory_id`  | integer   | not null, indexed, foreign key |
+| `seller_id`     | integer   | not null, indexed, foreign key |
+| `price`         | integer   | not null                       |
+| `created_at`    | integer   | not null                       |
+| `updated_at`    | integer   | not null                       |
 
 * index on title
+* `catergory_id` references `catergories`
+* `seller_id` references `users`
 
 ## `shopping_cart`
 
@@ -40,12 +43,15 @@
 | `created_at`  | integer   | not null                       |
 | `updated_at`  | integer   | not null                       |
 
+* `products_id` references `products`
+* `buyer_id` references `users`
+
 ## `categories`
 
 | column       | date type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `categories` | string    | not null, indexed, foreign key |
+| `category`   | string    | not null, indexed, foreign key |
 | `created_at` | integer   | not null                       |
 | `updated_at` | integer   | not null                       |
 
