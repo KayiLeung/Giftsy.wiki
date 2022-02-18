@@ -6,6 +6,11 @@
 * `has_one :shopping_cart`
 * `has_many :listings , through: :product`
 
+## `session_token`
+* `GET api/session_token` - return session_token
+* `POST /api/session_token` - creates a session_token
+* `DELETE /api/session_token` - remove session_token
+
 ## `products`
 
 * `GET /api/products` - return relevant products(filtered by data/params)
