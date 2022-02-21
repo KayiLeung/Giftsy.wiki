@@ -55,3 +55,11 @@
 | `created_at` | integer   | not null                       |
 | `updated_at` | integer   | not null                       |
 
+##`rating`
+
+| column       | date type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `buyer_id`   | integer   | not null, indexed, foreign key |
+| `product_id` | integer   | not null, indexed, foreign key |
+
