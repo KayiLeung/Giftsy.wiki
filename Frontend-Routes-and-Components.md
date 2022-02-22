@@ -1,1 +1,10 @@
-frontend routes and components
+## Organization for Frontend Components:
+
+* Root
+> > App
+> > * 
+NavSidebar
+NavLinks
+CurrentUserBlurb
+[ Main Component ]
+RightBar
