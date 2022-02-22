@@ -24,7 +24,7 @@ The main section in the splash page will say "Explore one-of-a kind finds from i
   * `Rating`
 * `/shopping_cart`
   * `cartDetails`
-* `/search/
+* `/search/`
   * `searchResults`
 
 
