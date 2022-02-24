@@ -19,7 +19,7 @@
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
-| `id`            | string    | not null, primary key.         |
+| `id`            | string    | not null, primary key          |
 | `title`         | string    | not null                       |
 | `description`   | string    | not null                       |
 | `quantity`      | string    | not null                       |
@@ -33,7 +33,7 @@
 * `catergory_id` references `catergories`
 * `seller_id` references `users`
 
-##orders
+## `orders`
 | column name  | date type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
@@ -42,6 +42,11 @@
 | `seller_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* index on `seller_id`, `buyer_id`, and `product_id`
+* `products_id` references `products`
+* `buyer_id` references `users`
+* `seller_id` references `users`
 
 ## `shopping_cart`
 
@@ -78,5 +83,6 @@
 | `product_id` | integer   | not null, indexed, foreign key |
 | `created_at` | integer   | not null                       |
 | `updated_at` | integer   | not null                       |
+
 * `buyer_id` references `users`
 * `products_id` references `products`
