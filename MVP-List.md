@@ -29,11 +29,13 @@ Giftsy is a clone of Esty - a e-commerce company allowing users to sell or buy h
 ## 4.Leaves Rating(2 days)
 * For Buyer
 > * Logged in users can rate purchased items
+> * users are able to update rating
 * All user can view who another user has rated that products through links on the product page
 
 ## 5.Create listing(2 days)
 * For seller
 > * Users can create listing and upload product's photos
+> * Users can updating listing or delete listing 
 
 ## 6.Search(2 days) 
 * All users can search for products by their color or materials
