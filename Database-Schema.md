@@ -73,7 +73,7 @@
 | `updated_at` | integer   | not null                       |
 * `products_id` references `products`
 
-##`rating`
+## `rating`
 
 | column       | date type | details                        |
 |--------------|-----------|--------------------------------|
