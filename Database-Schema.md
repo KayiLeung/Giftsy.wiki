@@ -23,14 +23,12 @@
 | `title`         | string    | not null                       |
 | `description`   | string    | not null                       |
 | `quantity`      | string    | not null                       |
-| `catergory_id`  | integer   | not null, indexed, foreign key |
 | `seller_id`     | integer   | not null, indexed, foreign key |
 | `price`         | integer   | not null                       |
 | `created_at`    | integer   | not null                       |
 | `updated_at`    | integer   | not null                       |
 
 * index on seller_id
-* `catergory_id` references `catergories`
 * `seller_id` references `users`
 
 ## `orders`
