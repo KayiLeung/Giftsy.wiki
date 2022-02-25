@@ -46,20 +46,6 @@
 * `buyer_id` references `users`
 * `seller_id` references `users`
 
-## `shopping_cart`
-
-| column        | date type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `products_id` | integer   | not null, indexed, foreign key |
-| `buyer_id`    | integer   | not null, indexed, foreign key |
-| `quantity`    | integer   | not null                       |
-| `created_at`  | integer   | not null                       |
-| `updated_at`  | integer   | not null                       |
-
-* `products_id` references `products`
-* `buyer_id` references `users`
-
 ## `categories`
 
 | column       | date type | details                        |
