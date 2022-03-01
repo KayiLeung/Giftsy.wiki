@@ -37,14 +37,13 @@
 | `id`         | integer   | not null, primary key          |
 | `buyer_id`   | integer   | not null, indexed, foreign key |
 | `product_id` | integer   | not null, indexed, foreign key |
-| `seller_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * index on `seller_id`, `buyer_id`, and `product_id`
 * `products_id` references `products`
 * `buyer_id` references `users`
-* `seller_id` references `users`
+
 
 ## `categories`
 
